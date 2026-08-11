@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+litellm
+pyarrow        # parquet IO
+openpyxl       # xlsx reference curves (evaluation/compliance.py)
+
+# LLM calls use LiteLLM directly: set your provider's usual environment
+# variables (OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY, ...) or point
+# inference/run_llm.py --api_base at your own LiteLLM proxy.

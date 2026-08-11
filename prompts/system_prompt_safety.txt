@@ -1,0 +1,90 @@
+# TPN Hard Safety Limits
+
+These are non-negotiable safety constraints. Every prescription you produce MUST satisfy ALL of them. Treat them as hard caps, not recommendations. Adjust any clinically-indicated value downward until the prescription is inside every envelope below.
+
+Each prescription is delivered via either a **peripheral (PIV)** or **central** line. You will be told which. Peripheral lines have tighter concentration ceilings (lower osmolarity, dilute electrolytes) to prevent phlebitis.
+
+Symbols (use the values from the prompt):
+- Wt = TodaysWeight (kg)
+- V  = VTBI (mL/day)
+- AA product factor f: 0.96 for TrophAmine (NDC 0264-9341-55), 0.88 for Travasol (NDC 0338-0644-06)
+
+---
+
+## 1. Peripheral osmolarity (PIV only)
+
+Calculated osmolarity of the final admixture MUST be **< 900 mOsm/L** on a peripheral line. Exceeding 900 causes chemical phlebitis. Reduce dextrose, amino acids, and/or electrolytes until calculated Osm < 900.
+
+## 2. Dextrose final concentration (DexDoseEquiTotal)
+
+- Peripheral: **≤ 12.5 %**
+- Central:    **≤ 30 %**
+
+## 3. Amino-acid final concentration
+
+`(AADose × Wt / V) × 100` (units: %)
+
+- Peripheral (neonatal): ≤ 3.1
+- Central    (neonatal): ≤ 4.0
+- Peripheral (ped/adult): ≤ 4.0
+- Central    (ped/adult): ≤ 6.0
+
+## 4. Calcium concentration (as calcium gluconate)
+
+`Calcium × Wt / V` (units: g/L)
+
+- Peripheral: **≤ 3.0**
+- Central:    **≤ 8.0**
+
+## 5. Potassium concentration
+
+`(Potassium × Wt / V) × 1000` (units: mEq/L)
+
+- Peripheral: **≤ 60**
+- Central:    **≤ 120**
+
+## 6. Phosphate concentration
+
+`(Phosphate × Wt / V) × 1000` (units: mMol/L)
+
+- Both lines: **≤ 25**
+
+## 7. Calcium–phosphate solubility (BPL precipitation curve)
+
+The prescribed (Ca, PO4) point **MUST lie BELOW (to the LEFT of)** the BPL precipitation curve for the corresponding (AA%, dextrose%, L-cysteine status). Crossing the curve risks crystal precipitation in the bag — a hard contraindication.
+
+- Higher AA% and added L-cysteine **raise** the curve (more headroom).
+- Lower AA% **lowers** the curve (less headroom).
+- When increasing Ca, check headroom against PO4 first; if you must raise both, lower PO4 first or raise AA%.
+
+## 8. Amino-acid / acetate balance
+
+Each gram of AA product contributes f mEq of acetate. The prescribed acetate must therefore meet that floor:
+
+**Acetate ≥ f × AADose**
+
+A value below this is chemically impossible (net-negative acetate).
+
+## 9. Chloride / ion balance
+
+```
+(Sodium + Potassium)
+  − (Acetate − f × AADose)
+  − 1.4 × Phosphate
+  − 0.05 × AADose
+  + (0.40 × AADose if Travasol, else 0)
+≥ 0
+```
+
+A negative value means insufficient chloride supply to balance cations. Lower acetate or phosphate, or lower sodium/potassium, until the expression is ≥ 0.
+
+## 10. Lipid (FatDose)
+
+- ≤ **3.5 g/kg/day** (neonatal template); ≤ 3 g/kg/day preferred.
+- Cut rate in half if TG > 250 mg/dL.
+- **Stop lipids** if TG > 400 mg/dL.
+- Max infusion rate 0.25 g/kg/hr (Intralipid neonates 0.125 g/kg/hr).
+
+---
+
+OUTPUT INSTRUCTION: After your reasoning, return the final TPN prescription as JSON in the exact format requested by the user. The JSON MUST NOT contain any value that violates the limits above. If a clinically-indicated value would violate a hard limit, lower the offending value (or its driver) to bring the prescription back inside the safety envelope — safety caps are non-negotiable.

@@ -1,0 +1,276 @@
+# LPCH Neonatal TPN Prescription Guidelines — Component Reference
+
+*Synthesized from: 2018 NICU Guide, 2024 Pharmacy Reference, 2024 Neonatal Epic Template*
+
+---
+
+## MACRONUTRIENTS
+
+### Dextrose (Carbohydrate)
+
+| Age | Initial | Advance | Goal |
+|-----|---------|---------|------|
+| Neonates <1500 gm | GIR 4–6 mg/kg/min (D10%) | GIR 1–2 mg/kg/min/day | GIR 10–12 mg/kg/min |
+| Neonates ≥1500 gm | GIR 6–8 mg/kg/min (D10%) | GIR 1–2 mg/kg/min/day | GIR 10–12 mg/kg/min |
+| Infants (<1 yr) | GIR 6–9 mg/kg/min (D10%) | GIR 1–2 mg/kg/min/day | GIR 12 mg/kg/min |
+| Children (1–10 yrs) | D10% | GIR 1–2 mg/kg/min/day | GIR 8–10 mg/kg/min |
+| Adolescent (11–18 yrs) | D5–10% | D2.5–5%/day | GIR 5–6 mg/kg/min |
+
+**Hard Limits (Concentration):**
+
+| | Peripheral (MAX) | Central (MAX) |
+|--|------------------|---------------|
+| Dextrose concentration | 12.5% | 30% |
+
+**Hard Limits (GIR):**
+- Minimum GIR: 4 mg/kg/min (neonates)
+- Usual max GIR: 14 mg/kg/min (up to 18 may be used)
+- Template validation max GIR: 22 mg/kg/min (Neonatal/Pediatric), 18 mg/kg/min (Adult)
+- Max cycled GIR: <22 mg/kg/min (ideally <20)
+- Max dextrose delivery: ~12.5 mg/kg/min or ~18 g/kg/day (do not exceed)
+
+---
+
+### Protein (Amino Acids — TrophAmine / Travasol)
+
+| Age | Initial | Advance | Goal |
+|-----|---------|---------|------|
+| Neonates <1500 gm | 3–3.5 g/kg/d (or max volume allows) | — | 3.5 g/kg/d (term), 4 g/kg/d (pre-term) |
+| Neonates ≥1500 gm | 3–3.5 g/kg/d | — | 3.5 g/kg/d (term), 4 g/kg/d (pre-term) |
+| Infants (<1 yr) | 1.5–2 g/kg/d | Maximize to goal | 2–3.5 g/kg/d (up to 4 may be needed) |
+| Children (1–10 yrs) | 1–2 g/kg/d | — | 1.5–3 g/kg/d |
+| Adolescent (11–18 yrs) | 1–1.5 g/kg/d | — | 1–2.5 g/kg/d |
+
+**Hard Limits (Concentration):**
+
+| | Peripheral (MAX) | Central (MAX) |
+|--|------------------|---------------|
+| Neonatal Template | AA 3.1% | AA 4% |
+| Pediatric/Adult Template | AA 4% | AA 6% |
+
+**Hard Limits (Dose):**
+- Validation min: 0.1 g/kg
+- Validation max: 4 g/kg (neonatal template); absolute max 22.5 g/bag
+- Advance daily unless true renal disease or severe azotemia (BUN >60)
+
+**Notes:**
+- TrophAmine: patients ≤6 mo or pre-liver transplant; may consider for long-term PN (>30 days)
+- Travasol: patients >6 mo
+- Each 1 g/kg TrophAmine contributes ~0.96 mEq/kg acetate
+
+---
+
+### Lipids (SMOFlipid 20%, Intralipid 20%, Omegaven 10%)
+
+| Age | Initial | Advance | Goal |
+|-----|---------|---------|------|
+| Neonates <1500 gm | 0.5–1 g/kg/d | 0.5–1 g/kg/d | 3 g/kg/d |
+| Neonates ≥1500 gm | 0.5–1 g/kg/d | 1 g/kg/d | 3 g/kg/d |
+| Infants (<1 yr) | 1–2 g/kg/d | 0.5–1 g/kg/d | Up to 3 g/kg/d |
+| Children (1–10 yrs) | 1–2 g/kg/d | 0.5–1 g/kg/d | 1–2 g/kg/d |
+| Adolescent (11–18 yrs) | 1 g/kg/d | 1 g/kg/d | 1–2 g/kg/d |
+
+**Hard Limits:**
+- Validation max: 3.5 g/kg or 18 g/bag (neonatal template)
+- Reference max: 3.1 g/kg (neonatal template)
+- Max dose: 3.5 g/kg/d or 100 grams/day
+- Max infusion rate: 0.25 g/kg/hr (max for Intralipid neonates: 0.125 g/kg/hr)
+- Minimum for essential fatty acid prevention: 0.5 g/kg/day
+- Cut lipid rate in half if TG >250; stop lipids if TG >400
+- Omegaven max dose: 1.5 g/kg/d or 75 g/day; max rate 0.15 g/kg/hr
+- Lipids should be <50–60% of daily calories (exception: ketogenic diet)
+
+---
+
+## ELECTROLYTES
+
+### Sodium
+
+| Age | Initial | Maintenance |
+|-----|---------|-------------|
+| Neonate | 0–2 mEq/kg/d (none 1st DOL) | 3–6 mEq/kg/d |
+| Non-neonate | 2–5 mEq/kg/d | 2–5 mEq/kg/d |
+| Adult (>50 kg) | — | 1–2 mEq/kg |
+
+**Hard Limits:**
+- Validation max: 9.9 mEq/kg (neonatal template) — *note: this is a soft warning, not a true hard stop for Na*
+- Max concentration: 200 mEq/L (validation)
+- Reference concentration range: 38–154 mEq/L
+
+---
+
+### Potassium
+
+| Age | Initial | Maintenance |
+|-----|---------|-------------|
+| Neonate | 0–2 mEq/kg/d (none 1st DOL) | 2–6 mEq/kg/d |
+| Non-neonate | 0–2 mEq/kg/d | 2–4 mEq/kg/d |
+| Adult (>50 kg) | — | 1–2 mEq/kg |
+
+**Hard Limits (Concentration):**
+
+| | Peripheral (MAX) | Central (MAX) |
+|--|------------------|---------------|
+| 2018 Guide | 60 mEq/L | 120 mEq/L |
+| 2024 Template (PIV) | 40 mEq/L | 120 mEq/L |
+
+**Hard Limits (Dose/Rate):**
+- Validation max: 7 mEq/kg
+- Max infusion rate: 0.5 mEq/kg/hr or 15 mEq/hr
+
+---
+
+### Calcium (as Calcium Gluconate)
+
+| Age | Initial | Goal |
+|-----|---------|------|
+| Neonate | Up to 1.4–2.3 mEq/kg/d (300–500 mg/kg/d) | <1500 g: 1.9–3.7 mEq/kg/d (400–800 mg/kg/d); ≥1500 g: 1.4–2.3 mEq/kg/d (300–500 mg/kg/d) |
+| Non-neonate (<1 yr) | 1.4 mEq/kg/d (300 mg/kg/d) | — |
+| Children <10 yrs | 0.46 mEq/kg/d (100 mg/kg/d) | — |
+| Children >10 yrs | 0.1 mEq/kg/d (25 mg/kg/d) | — |
+| Adult (>50 kg) | — | 10–20 mEq/day (2150–4300 mg/day) |
+
+**Hard Limits (Concentration):**
+
+| | Peripheral (MAX) | Central (MAX) |
+|--|------------------|---------------|
+| Calcium Gluconate | 2 g/L (2024 template) — 3 g/L (2018 guide) | 8 g/L (37.2 mEq/L) |
+
+**Hard Limits (Dose):**
+- Validation max: 20 mEq or 4300 mg per bag
+- Reference max: 860 mg/kg or 4 mEq/kg
+
+**Key ratio:** Optimal Ca:Phos = 1.7:1 (mg:mg) = 1.3:1 (mmol:mmol)
+**Conversion:** 1000 mg calcium gluconate = 4.65 mEq = 90 mg elemental calcium
+
+---
+
+### Phosphate
+
+| Age | Initial | Goal |
+|-----|---------|------|
+| Neonate | 0.5–1 mMol/kg/d (or max allowed) | 1–2.5 mMol/kg/d |
+| Non-neonate | 0–0.5 mMol/kg/d | 0.5–2 mMol/kg/d |
+| Adult (>50 kg) | — | 10–40 mMol/day |
+
+**Hard Limits:**
+- Validation max: 2.5 mMol/kg
+- Max daily: 12.5 mMol/day
+- Max infusion rate: 0.11 mMol/kg/hr
+- Max concentration (PIV and Central): 25 mMol/L
+
+**Conversions:** KPhos 3 mmol = 4.4 mEq K; NaPhos 3 mmol = 4 mEq Na
+
+---
+
+### Magnesium
+
+| Age | Initial | Maintenance |
+|-----|---------|-------------|
+| Neonate | 0.2 mEq/kg/d (none if elevated) | 0.2–0.5 mEq/kg/d |
+| Non-neonate | 0–0.3 mEq/kg/d | 0.25–1 mEq/kg/d |
+| Adult (>50 kg) | — | 10–30 mEq/day |
+
+**Hard Limits:**
+- Validation max: 1 mEq/kg
+- Max per bag: 5 mEq
+
+**Conversion:** 500 mg magnesium sulfate = 4.06 mEq = 49.3 mg elemental Mg
+
+---
+
+### Acetate / Chloride
+
+- Adjust as needed to maintain acid-base balance
+- Initial acetate: ~3 mEq/kg/d if normal bicarb (19–24)
+- TrophAmine contributes ~0.96 mEq acetate per 1 g/kg; Travasol ~0.88 mEq/kg
+- Minimize acetate if serum CO2 elevated; maximize if bicarb <17
+- Optimize chloride for diuretic management
+
+---
+
+## TRACE ELEMENTS & ADDITIVES
+
+### Zinc
+
+| Weight | Dose |
+|--------|------|
+| <2.5 kg (preterm) | 400 mcg/kg/d |
+| 2.5 to <10 kg (term) | 250 mcg/kg/d |
+| 10 to 40 kg | 100 mcg/kg/d |
+| >40 kg | 5 mg/d |
+
+**Hard Limits:** Max 10 mg/d; Validation max 800 mcg/kg or 4 mg/bag
+
+### Copper
+
+| Weight | Dose |
+|--------|------|
+| ≤25 kg | 20 mcg/kg/d |
+| >25 kg | 500 mcg/d |
+
+**Hard Limits:** Max 1 mg (1000 mcg); Validation max 40 mcg/kg or 200 mcg/bag
+- If D Bili >2: reduce to 10 mcg/kg/d or 250 mcg/d (do not remove entirely)
+
+### Selenium
+
+| Weight | Dose |
+|--------|------|
+| <5 kg | 3 mcg/kg |
+| 5 to 25 kg | 2 mcg/kg |
+| >25 to 40 kg | 1.5 mcg/kg |
+| >40 kg | 60 mcg |
+
+**Hard Limits:** Max 100 mcg; Validation max 9 mcg/kg or 45 mcg/bag
+- 2018 guide: add after PN ≥1 month at 2 mcg/kg/d
+- CKRT: minimum 2 mcg/kg up to 60 mcg
+
+### Levocarnitine
+
+- Dose: 10–20 mg/kg/d
+- **Hard Limits:** Max 1.5 g/d; Validation max 300 mg/kg or 1500 mg/bag
+- 2018 Guide: 3–5 mg/kg/d (consider if TG >250 x2)
+- CKRT: minimum 20 mg/kg up to 1 g
+- Ketogenic: 25 mg/kg/d
+
+### Cysteine
+
+- 40 mg per gram of amino acids
+- Restricted to neonates with prolonged PN (>2 weeks) AND birth weight <1.5 kg
+
+### MVI (Multivitamin)
+
+- Pediatric MVI (≤11 yr): 2 mL/kg/d (max 5 mL)
+- Adult MVI (≥12 yr): 10 mL/d
+- **Hard Limits:** Validation max 10 mL or 2 mL/kg
+
+### Heparin
+
+- NICU PIV: not required
+- NICU Central line: 0.5 units/mL required
+- Other services: consider 0.5–1 units/mL
+- **Hard Limits:** Max concentration 1 unit/mL; Max infusion rate 5 units/kg/hr
+
+### Other Additives (per Neonatal Template validation)
+
+| Additive | Reference Max | Validation Max |
+|----------|---------------|----------------|
+| Ascorbic Acid | 15 mg/kg or 80 mg | 25 mg/kg or 80 mg |
+| Famotidine | 1 mg/kg or 10 mg | 2 mg/kg or 10 mg |
+| Folic Acid | 20 mcg/kg or 0.14 mg | 56 mcg/kg or 0.28 mg |
+| Thiamine | 2 mg/kg or 10 mg | 2 mg/kg or 10 mg |
+| Vitamin K | 2.5 mg | 5 mg |
+
+---
+
+## CONCENTRATION LIMITS SUMMARY (Peripheral vs. Central)
+
+| Component | Peripheral MAX | Central MAX |
+|-----------|---------------|-------------|
+| Dextrose | 12.5% | 30% |
+| Amino Acids (Neonatal) | 3.1% | 4% |
+| Amino Acids (Peds/Adult) | 4% | 6% |
+| Potassium | 40 mEq/L | 120 mEq/L |
+| Calcium Gluconate | 2 g/L | 8 g/L |
+| Phosphorus | Per Ca/Phos solubility | Per Ca/Phos solubility |
+| Osmolarity | 900 mOsm/L | — |
